@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body{
+            background: aqua;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        #box{
+            height: 550px;
+            width: 600px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 50px orange;
+        }
+        input{
+            padding: 5px;
+            width: 6cm;
+        }
+        #comment{
+            padding: 50px;
+            width: 10.1cm;
+            margin-bottom: 0.5cm;
+        }
+        h1{
+            margin-left: 4cm;
+            color: brown;
+        }
+        #hi{
+            width: 12.45cm;
+        }
+        #form :hover{
+            color: blue;
+        }
+        button{
+            height: 1cm;
+            width: 3cm;
+            margin-left: 4.5cm;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <div id="form">
+            <h1>Contact Us</h1>
+            <p>YOUR NAME*</p>
+            <input type="text" placeholder="First name">       <input type="text" placeholder="Last name">
+            <P>EMAIL ADDRESS*</P>
+            <input type="email" placeholder="Eg.example@gmail.com" id="hi">
+            <p>PHONE NUMBER</p>
+            <input type="number" placeholder="Eg. 18000-78900" id="hi">
+            <p>MESSAGE</p>
+            <input type="text" placeholder="Please enter your comments..." id="comment"><br>
+            <button>Submit</button>
+        </div>
+    </div>
+</body>
+</html>

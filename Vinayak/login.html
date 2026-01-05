@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<style>
+    body{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        /* background: linear-gradient(red,orange,pink,blue); */
+        background-color: black;
+        height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+}
+#form{
+    height: 300px;
+    width: 300px;
+    background: linear-gradient(red,orange,aqua);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 50px purple;
+    animation: slideDown 1s ease;
+}
+@keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+#ch{
+    padding: 10px;
+    width: 200px;
+}
+#chh{
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    transition: 0.4s;
+    border: none;
+}
+#ani :hover{
+    background-color: blue;
+    transform: scale(1.2);
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+</style>
+<body>
+    <div id="container">
+        <form id="form" action="PHP">
+        <h1>login page</h1>
+        <input id="ch" type="text" placeholder="Ussername"><img src="user.png" alt=""><br><br>
+        <input id="ch" type="password" placeholder="Password"><img src="lock-keyhole.png" alt=""><br><br>
+        <input type="checkbox">Login with OTP &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#">Forgot Password</a><br><br>
+        <a href="#">Don't have an account?</a><br><br>
+        <div id="ani"><input id="chh" type="submit" value="Login"></div>
+        </form>
+    </div>   
+</body>
+</html>

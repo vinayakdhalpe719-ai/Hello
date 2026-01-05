@@ -1,0 +1,88 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}*
+#main{
+    height: 150px;
+    width: 100%;
+    background-color: rgb(2, 2, 253);
+    display: flex;
+    align-items: center;
+}
+img{
+    height: 152px;
+}
+p{
+    color: white;
+    font-weight: 900;
+    font-size: 40px;
+    padding: 300px;
+    text-align: center;  
+}
+#nav{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(255, 69, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#sidebar{
+    height: 512px;
+    width: 200px;
+    background-color: rgb(2, 2, 253);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+#logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 22px;
+}
+#hero{
+    background-color: aqua;
+    height: 515px;
+    width: 1155px;
+    /* display: flex; */
+    flex-wrap: wrap;
+    /* margin-left: 100px; */
+}
+#hero :hover{
+    color: red;
+}
+li{
+    margin-left: 40px;
+    margin-top: 20px;
+    color: black;
+}
+h1{
+    margin: 2px;
+}
+#hero h2{
+    margin-left: 25px;
+    margin-top: 0px;
+}
+#hero1{
+    display: flex;
+}
+#hero1 li{
+    margin-left: -150px;
+    margin-bottom: 0px;
+    color: black;
+}
+#hero1 :hover{
+    color: red;
+}
+h2{
+    margin-left: -900px;
+    margin-top: -25px;
+}
+
